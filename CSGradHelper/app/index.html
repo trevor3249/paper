@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSGradHelper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">AI Research Helper for CS Students</p>
+        <h1>CSGradHelper</h1>
+        <p class="subtitle">面向计算机研究生和博士生的轻量级科研小助手：论文笔记、实验日志、代码报错、组会周报和写作检查。</p>
+        <div class="actions">
+          <button onclick="fillExample()">填充示例</button>
+          <button class="ghost" onclick="clearAll()">清空</button>
+        </div>
+      </div>
+      <div class="card stat">
+        <span>当前版本</span>
+        <strong>Prototype v0.1</strong>
+        <p>无需安装，打开网页即可体验。</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Paper Note</h2>
+        <p>把论文整理成研究问题、方法、实验、优点和局限。</p>
+      </article>
+      <article class="card">
+        <h2>Experiment Log</h2>
+        <p>记录命令、参数、指标、失败原因和下一步计划。</p>
+      </article>
+      <article class="card">
+        <h2>Error Helper</h2>
+        <p>保存代码报错与调试过程，减少重复排错。</p>
+      </article>
+      <article class="card">
+        <h2>Weekly Report</h2>
+        <p>快速生成组会汇报结构，展示本周进展和下周计划。</p>
+      </article>
+    </section>
+
+    <section class="workspace card">
+      <div>
+        <h2>科研记录输入</h2>
+        <p>把论文笔记、实验日志或报错信息粘贴到这里，点击生成摘要。</p>
+      </div>
+      <textarea id="input" placeholder="例如：本周阅读了两篇论文，完成 Transformer baseline 实验，val_acc=82.4，但验证集在 epoch 20 后不再提升……"></textarea>
+      <button onclick="generateSummary()">生成研究摘要</button>
+      <pre id="output">等待输入……</pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
