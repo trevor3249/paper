@@ -1,0 +1,112 @@
+:root {
+  --bg: #f7f3ea;
+  --text: #1f1f1f;
+  --muted: #6d6a64;
+  --card: #ffffff;
+  --border: #242424;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page {
+  width: min(1120px, 92vw);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  align-items: stretch;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(44px, 7vw, 84px);
+  line-height: 0.95;
+  margin: 8px 0 18px;
+}
+
+.subtitle {
+  max-width: 720px;
+  font-size: 20px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.actions { display: flex; gap: 12px; margin-top: 24px; }
+button {
+  border: 2px solid var(--border);
+  background: #111;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+button.ghost { background: transparent; color: #111; }
+
+.card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 8px 8px 0 #1f1f1f;
+}
+
+.stat { display: flex; flex-direction: column; justify-content: center; }
+.stat span { color: var(--muted); }
+.stat strong { font-size: 28px; margin: 8px 0; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 28px 0;
+}
+.grid h2 { margin-top: 0; }
+.grid p { color: var(--muted); line-height: 1.6; }
+
+.workspace { margin-top: 24px; }
+textarea {
+  width: 100%;
+  min-height: 160px;
+  margin: 16px 0;
+  padding: 16px;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  font-size: 16px;
+  line-height: 1.6;
+  resize: vertical;
+}
+pre {
+  white-space: pre-wrap;
+  background: #f2eee6;
+  border: 1px dashed #999;
+  padding: 18px;
+  border-radius: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr; }
+}

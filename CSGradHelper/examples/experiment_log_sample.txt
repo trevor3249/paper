@@ -1,0 +1,9 @@
+Date: 2026-04-29
+Project: baseline-transformer-classification
+Command: python train.py --model transformer --lr 1e-4 --batch_size 32 --epochs 50
+Dataset: sample_text_cls_v1
+Metric: Accuracy
+Result: val_acc=82.4, test_acc=81.7
+Issue: training loss decreases but validation accuracy stops improving after epoch 20
+Error: no runtime error, but possible overfitting
+Next Step: try dropout=0.3, early stopping, and learning rate decay
